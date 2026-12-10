@@ -6,3 +6,5 @@ Each folder under `skills/` is a test fixture named `sm-test-*`. Every fixture r
 
 - `skills/sm-test-alpha` also holds `scripts/hello.sh` (executable) and `references/note.md`, to test nested files and the executable bit.
 - `skills/sm-test-beta` … `skills/sm-test-zeta` hold only `SKILL.md`.
+
+Commit 3 marker: root README only, for the Skill Manager upgrade-check test (step 3.7).
